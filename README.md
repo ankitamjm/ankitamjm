@@ -1,16 +1,58 @@
-## Hi there 👋
 
-<!--
-**ankitamjm/ankitamjm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi, I'm Ankita 👋</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">
+  First-Year B.Tech CSE Student
+</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  Aspiring Software Engineer | Lifelong Learner
+</p>
+
+---
+
+### 👩‍💻 About Me
+
+- 🎓 First-year Computer Science student.
+- 🌱 Currently learning Java, Python and DSA.
+- 💡 Interested in software development and problem-solving.
+- 🚀 Exploring backend development and AI.
+- 🎯 Working towards my goal of becoming an SDE.
+
+### 🛠️ Skills
+
+- Programming: Java, Python, SQL
+- Web Development: HTML, CSS
+- Tools: VS Code, Git, GitHub
+- Concepts: Object-Oriented Programming
+
+### 📚 Currently Learning
+
+- Data Structures and Algorithms
+- Advanced Java
+- Database Management Systems
+- Backend Development
+
+### 🚀 My Projects
+
+- UniConnect – University Admission Portal
+- Smart Appointment Slot Recovery System
+- Clothing Fit Intelligence System
+
+### 🏆 Certifications
+
+- Fundamentals of Java – Scaler Topics
+
+### 🔗 Connect With Me
+
+- LinkedIn: Add your profile link
+- LeetCode: Add your profile link
+- CodeChef: Add your profile link
+
+---
+
+<p align="center">
+  Thanks for visiting my profile! ⭐
+</p>
+
+
