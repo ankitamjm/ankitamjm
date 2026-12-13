@@ -1,58 +1,34 @@
+Create a professional, modern and visually attractive GitHub Profile README for a first-year B.Tech Computer Science and Engineering student.
 
-<h1 align="center">Hi, I'm Ankita 👋</h1>
+My profile details:
 
-<h3 align="center">
-  First-Year B.Tech CSE Student
-</h3>
+- First-Year B.Tech CSE Student
+- Preparing for a Software Development Engineer (SDE) role.
+- Currently learning Data Structures and Algorithms (DSA).
+- Programming languages: Java and Python.
+- Interested in Web Development.
+- Exploring Backend Development and Artificial Intelligence (AI).
+- Passionate about Software Development and Problem Solving.
 
-<p align="center">
-  Aspiring Software Engineer | Lifelong Learner
-</p>
+Design requirements:
 
----
+1. Use a clean, professional dark theme with blue accents.
+2. Add a welcoming introduction with my name.
+3. Include an About Me section.
+4. Display Java and Python technology icons.
+5. Include my current learning areas and technical interests.
+6. Add a section for projects and achievements.
+7. Include GitHub statistics and contribution streak.
+8. Add sections for LeetCode, CodeChef and LinkedIn.
+9. Use attractive badges, icons and separators.
+10. Keep the design organized, beginner-friendly and recruiter-friendly.
 
-### 👩‍💻 About Me
+Important:
+- Do not portray me as an experienced developer.
+- Highlight that I am a first-year student who is actively learning.
+- Use authentic and professional descriptions.
+- Generate complete, ready-to-paste GitHub README.md Markdown code.
 
-- 🎓 First-year Computer Science student.
-- 🌱 Currently learning Java, Python and DSA.
-- 💡 Interested in software development and problem-solving.
-- 🚀 Exploring backend development and AI.
-- 🎯 Working towards my goal of becoming an SDE.
 
-### 🛠️ Skills
-
-- Programming: Java, Python, SQL
-- Web Development: HTML, CSS
-- Tools: VS Code, Git, GitHub
-- Concepts: Object-Oriented Programming
-
-### 📚 Currently Learning
-
-- Data Structures and Algorithms
-- Advanced Java
-- Database Management Systems
-- Backend Development
-
-### 🚀 My Projects
-
-- UniConnect – University Admission Portal
-- Smart Appointment Slot Recovery System
-- Clothing Fit Intelligence System
-
-### 🏆 Certifications
-
-- Fundamentals of Java – Scaler Topics
-
-### 🔗 Connect With Me
-
-- LinkedIn: Add your profile link
-- LeetCode: Add your profile link
-- CodeChef: Add your profile link
-
----
-
-<p align="center">
-  Thanks for visiting my profile! ⭐
-</p>
 
 
